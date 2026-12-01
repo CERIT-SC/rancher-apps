@@ -33,7 +33,7 @@ roleRef:
 {{- end }}
 {{- if eq .Values.k8sApiAccess "fullaccess" }}
 apiVersion: rbac.authorization.k8s.io/v1
-kind: ClusterRoleBinding
+kind: RoleBinding
 metadata:
   name: {{ include "matrix-hermes.fullname" . }}-fullaccess
   labels:
