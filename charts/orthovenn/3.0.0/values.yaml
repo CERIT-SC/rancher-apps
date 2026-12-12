@@ -108,7 +108,7 @@ db:
 api:
   image:
     repository: cerit.io/cerit/orthovenn3-api
-    tag: "2025-03-10"
+    tag: "2026-12-09"
     digest: ""
     pullPolicy: IfNotPresent
 
