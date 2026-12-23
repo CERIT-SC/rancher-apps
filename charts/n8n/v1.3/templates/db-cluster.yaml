@@ -27,7 +27,7 @@ spec:
       enabled: false
 
   monitoring:
-    enablePodMonitor: true
+    enablePodMonitor: false
 
   postgresql:
     parameters:
