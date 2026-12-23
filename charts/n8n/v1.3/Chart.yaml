@@ -3,7 +3,7 @@ name: n8n
 description: Flexible AI workflow automation for technical teams.
 type: application
 version: 1.3
-appVersion: 2.48.8
+appVersion: 2.50.19
 icon: file://charts/n8n/v1.1/n8n-logo.svg
 keywords:
 - AI
