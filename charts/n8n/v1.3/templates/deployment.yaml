@@ -16,6 +16,7 @@ spec:
       labels:
         app: {{ .Release.Name }}
     spec:
+      automountServiceAccountToken: false
       securityContext:
         fsGroupChangePolicy: OnRootMismatch
         fsGroup: 1000
