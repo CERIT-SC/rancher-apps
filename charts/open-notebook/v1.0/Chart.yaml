@@ -2,7 +2,7 @@ apiVersion: v2
 name: open-notebook
 description: "An open source, privacy-focused alternative to Google's Notebook LM. Multi-model AI research tool with support for 16+ providers."
 type: application
-version: 1.0
+version: '1.0'
 appVersion: "1.16.0"
 icon: file://charts/open-notebook/v1.0/logo.svg
 keywords:

@@ -89,8 +89,8 @@ spec:
   - to: # database
     - podSelector:
         matchLabels:
-         {{- include "open-notebook.selectorLabels" . | nindent 6 }}
-         app.kubernetes.io/component: surrealdb
+          {{- include "open-notebook.selectorLabels" . | nindent 10 }}
+          app.kubernetes.io/component: surrealdb
     ports:
     - protocol: TCP
       port: 8000
