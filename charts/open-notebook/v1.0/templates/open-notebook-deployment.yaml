@@ -36,6 +36,7 @@ spec:
         {{- include "open-notebook.selectorLabels" . | nindent 8 }}
         app.kubernetes.io/component: open-notebook
     spec:
+      automountServiceAccountToken: false
       securityContext:
         runAsNonRoot: {{ .Values.securityContext.runAsNonRoot }}
         seccompProfile:
