@@ -24,7 +24,7 @@ surrealdb:
 images:
   openNotebook:
     repository: cerit.io/ai/open-notebook
-    tag: "v1.8.0"
+    tag: "v1.16.0"
     pullPolicy: Always
   surrealdb:
     repository: surrealdb/surrealdb
